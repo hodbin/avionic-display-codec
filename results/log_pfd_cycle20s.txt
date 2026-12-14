@@ -1,0 +1,34 @@
+x264 4:2:0                                   24      625.8 kbps  CR   904.8  PSNR  35.69  readout  31.52  maxerr 242
+x264 4:2:0                                   42      169.4 kbps  CR  3342.2  PSNR  29.24  readout  23.51  maxerr 255
+x264 4:2:0                                   18     1032.6 kbps  CR   548.4  PSNR  36.20  readout  31.87  maxerr 190
+x264 4:2:0                                   36      248.7 kbps  CR  2277.0  PSNR  32.27  readout  27.30  maxerr 255
+x264 4:2:0                                   30      379.7 kbps  CR  1491.2  PSNR  34.43  readout  30.05  maxerr 255
+x264 4:4:4                                   24      605.7 kbps  CR   934.9  PSNR  42.51  readout  38.83  maxerr 171
+x264 4:4:4                                   18      966.8 kbps  CR   585.7  PSNR  46.66  readout  43.52  maxerr 111
+x264 4:4:4                                   30      379.6 kbps  CR  1491.5  PSNR  38.47  readout  33.78  maxerr 239
+x264 4:4:4                                   42      191.0 kbps  CR  2964.7  PSNR  30.36  readout  24.22  maxerr 255
+x264 4:4:4                                   36      257.7 kbps  CR  2197.2  PSNR  34.39  readout  28.83  maxerr 255
+x265 4:4:4                                   36      274.6 kbps  CR  2061.9  PSNR  34.76  readout  30.97  maxerr 255
+x265 4:4:4                                   42      159.6 kbps  CR  3547.0  PSNR  30.10  readout  25.87  maxerr 255
+x265 4:4:4                                   24      832.3 kbps  CR   680.3  PSNR  44.71  readout  42.31  maxerr 238
+x265 4:4:4                                   30      480.7 kbps  CR  1178.0  PSNR  39.91  readout  36.62  maxerr 255
+x265 4:4:4                                   18     1385.1 kbps  CR   408.8  PSNR  48.94  readout  47.96  maxerr 208
+AV1 libaom 4:4:4                             60      580.0 kbps  CR   976.3  PSNR  34.49  readout  30.25  maxerr 255
+AV1 libaom 4:4:4                             50      689.9 kbps  CR   820.7  PSNR  38.27  readout  35.85  maxerr 255
+AV1 libaom 4:4:4                             40      874.8 kbps  CR   647.3  PSNR  42.56  readout  41.78  maxerr 254
+AV1 libaom 4:4:4                             20     1739.7 kbps  CR   325.5  PSNR  49.40  readout  50.76  maxerr 199
+AV1 libaom 4:4:4                             30     1268.2 kbps  CR   446.5  PSNR  46.10  readout  46.25  maxerr 225
+AV1 libaom 4:4:4 screen                      60      439.0 kbps  CR  1289.8  PSNR  34.87  readout  30.88  maxerr 255
+AV1 libaom 4:4:4 screen                      30     1076.1 kbps  CR   526.2  PSNR  46.29  readout  46.58  maxerr 225
+AV1 libaom 4:4:4 screen                      20     1526.5 kbps  CR   370.9  PSNR  49.57  readout  51.06  maxerr 194
+AV1 libaom 4:4:4 screen                      50      526.4 kbps  CR  1075.7  PSNR  38.62  readout  36.53  maxerr 255
+AV1 libaom 4:4:4 screen                      40      696.9 kbps  CR   812.5  PSNR  42.82  readout  42.28  maxerr 245
+PNG                                                13760.9 kbps  CR    41.1  PSNR    inf  readout    inf  maxerr   0
+JPEG-LS                                            23043.3 kbps  CR    24.6  PSNR    inf  readout    inf  maxerr   0
+FFV1 (RGB)                                         15969.0 kbps  CR    35.5  PSNR    inf  readout    inf  maxerr   0
+x264 lossless RGB                                   4986.5 kbps  CR   113.6  PSNR    inf  readout    inf  maxerr   0
+x264 4:4:4 qp0 (colour conversion only)             3507.6 kbps  CR   161.4  PSNR  56.68  readout  65.28  maxerr   2
+x265 lossless RGB                                   5243.6 kbps  CR   108.0  PSNR    inf  readout    inf  maxerr   0
+AV1 libaom lossless RGB screen                      7137.4 kbps  CR    79.3  PSNR    inf  readout    inf  maxerr   0
+JPEG XL lossless                                    8099.8 kbps  CR    69.9  PSNR    inf  readout    inf  maxerr   0
+written: ../results/rd_pfd_cycle20s.csv

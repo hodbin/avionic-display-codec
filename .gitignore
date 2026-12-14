@@ -1,0 +1,14 @@
+# local material that is not part of the project (company test images, notes)
+private/
+
+# generated data, recreated with src/pfd_gen.py
+data/*.mkv
+data/*.rgb
+data/*.yuv
+data/*_truth.csv
+
+# temporary encodes of rd_baseline.py --keep
+results/enc_*/
+
+__pycache__/
+*.pyc
